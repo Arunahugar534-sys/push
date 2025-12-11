@@ -9,5 +9,5 @@ jobs:
    steps:
      - name: print commit and actor
        run: |
-           echo "Print commit: $ {{ github.event.head.commit.message }}
-           echo "Print actor: $ {{ github.actor }}
+           echo "Print commit: ${{ github.event.head.commit.message }}"
+           echo "Print actor: ${{ github.actor }}"
