@@ -1,0 +1,13 @@
+name: Push and print message
+on:
+ push:
+   branches:
+     - main
+jobs:
+ print-info:
+   runs-on: ubuntu-latest
+   steps:
+     - name: print commit and actor
+       run: |
+           echo "Print commit: $ {{ github.event.head.commit.message }}
+           echo "Print actor: $ {{ github.actor }}
